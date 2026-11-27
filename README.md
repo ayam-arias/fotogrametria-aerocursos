@@ -24,6 +24,9 @@ Cada módulo incluye objetivos, ejemplos resueltos, autoevaluación y referencia
 - **Nube LiDAR sintética en 360°** (Módulo II): clases, retornos múltiples, intensidad, elevación y escaneo simulado con dron.
 - **MDT, MDS y MDS − MDT** (Módulo V): modelos 3D con exageración vertical, curvas de nivel, perfil topográfico y consulta de cotas.
 
+- **Despegue, plan de vuelo y aterrizaje** (Módulo II): multirrotor, ala fija y VTOL, con galería de modelos profesionales y sus fichas.
+- **Procesamiento simulado** (Módulo V): de las fotos al ortomosaico en 8 pasos, con los nombres de menú de Metashape, PIX4D, WebODM/ODM, DJI Terra e Inpho UASMaster.
+
 Las escenas usan [three.js](https://threejs.org) (licencia MIT) y datos sintéticos generados en el navegador. Línea de costa del globo: Natural Earth (dominio público).
 
 ## Uso
