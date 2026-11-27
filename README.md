@@ -17,6 +17,15 @@ Sitio didáctico e interactivo con toda la materia del curso de fotogrametría a
 
 Cada módulo incluye objetivos, ejemplos resueltos, autoevaluación y referencias en formato APA 7.ª edición. Los valores iniciales de cada calculadora reproducen los ejemplos de las clases.
 
+## Escenas 3D interactivas
+
+- **Globo terrestre** (Módulo I): gira el planeta, haz clic en cualquier lugar y obtén latitud, longitud, grados-minutos-segundos y huso/coordenadas UTM.
+- **Simulador de vuelo** (Módulos I, II y III): un dron recorre el plan de vuelo, dispara las fotos y construye en vivo el traslape longitudinal y lateral, las estaciones de cámara, los puntos de enlace y los rayos homólogos de la aerotriangulación.
+- **Nube LiDAR sintética en 360°** (Módulo II): clases, retornos múltiples, intensidad, elevación y escaneo simulado con dron.
+- **MDT, MDS y MDS − MDT** (Módulo V): modelos 3D con exageración vertical, curvas de nivel, perfil topográfico y consulta de cotas.
+
+Las escenas usan [three.js](https://threejs.org) (licencia MIT) y datos sintéticos generados en el navegador. Línea de costa del globo: Natural Earth (dominio público).
+
 ## Uso
 
 Sitio estático (HTML, CSS y JavaScript, sin dependencias). Para verlo en local basta con abrir `index.html` o ejecutar:
