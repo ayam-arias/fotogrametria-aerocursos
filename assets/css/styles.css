@@ -351,3 +351,20 @@ canvas.profile{width:100%;height:170px;background:#fff;border:1px solid var(--li
 .dcard .tp{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
 .dcard ul{margin:8px 0 0;padding-left:18px;font-size:.88rem}
 .dcard .cap{font-size:.74rem;color:var(--muted);font-style:italic;margin-top:auto;padding-top:8px}
+.dcard .ph figure.prod{background:#fff}
+.dcard .ph figure.prod img{object-fit:contain;padding:10px}
+.dcard .dh{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dcard img.brand{height:22px;width:auto;max-width:110px;object-fit:contain}
+.softs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:14px 0}
+@media(max-width:1000px){.softs{grid-template-columns:1fr 1fr}}
+.scard{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.scard figure img{aspect-ratio:16/10;object-fit:cover;border-radius:0}
+.scard .sph{aspect-ratio:16/10;display:grid;place-items:center;background:linear-gradient(135deg,var(--navy-d),var(--navy));color:var(--yellow);font-family:var(--head);font-weight:700}
+.scard .tx{padding:10px 12px 12px}
+.scard h4{font-size:.95rem;margin:6px 0 2px}
+.scard p{font-size:.84rem;color:#555;margin:0}
+.slogo{height:30px;width:auto;max-width:130px;object-fit:contain}
+.slogo-t{font-family:var(--head);font-weight:700;color:#3b8a3e;font-size:1.1rem}
+.soft-logo{height:46px;display:flex;align-items:center;margin-bottom:6px}
+.soft-logo img{max-height:42px;max-width:200px}
+.soft-logo span{font-family:var(--head);font-weight:700;font-size:1.3rem;color:#3b8a3e}
